@@ -8,5 +8,3 @@ To find your Balatro save file(s) on Windows:
 2. Type: %AppData%/Balatro
 3. Select and open folders 1, 2, or 3
 4. Upload profile.jkr to Balatro Stat Compiler
-
-
